@@ -1,0 +1,40 @@
+# dependencies
+/node_modules
+client/node_modules
+server/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# build outputs
+/.next/
+/out/
+/build/
+/dist/
+client/dist/
+server/dist/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+.env
+client/.env*.local
+server/.env
+
+# SQLite database files
+prisma/*.db
+prisma/*.db-journal
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
