@@ -59,3 +59,10 @@ npm start
 node scripts/test-e2e-suite.js
 node scripts/test-express-api.js
 ```
+
+---
+
+## Repository History Note
+
+> **Note:** The application design, incremental implementation across all stages, Vite + Express architecture migration, and local verification were completed beforehand. The modular commit history in this repository was subsequently organized and added cleanly when publishing the completed codebase to GitHub.
+
